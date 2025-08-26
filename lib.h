@@ -1,0 +1,1 @@
+char* read_script(char* buff, int fd);
